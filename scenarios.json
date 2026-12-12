@@ -1,0 +1,47 @@
+{
+  "method": "EphemerisAppearance",
+  "scenarios": {
+    "moon-illumination": {
+      "question": "How bright was the visible face of the Moon at this date?",
+      "read": "Multiply the illuminatedFraction by 100 for percent illumination.",
+      "show": [
+        "object",
+        "illuminatedFraction",
+        "phaseAngleDegrees"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Moon",
+        "geometric": false
+      }
+    },
+    "compare-moon-a-week-later": {
+      "question": "How did the illuminated fraction change over a week?",
+      "read": "Compare illuminatedFraction with the previous Moon result.",
+      "show": [
+        "object",
+        "illuminatedFraction",
+        "phaseAngleDegrees"
+      ],
+      "parameters": {
+        "time": "2000-01-08T12:00:00Z",
+        "objectName": "Moon",
+        "geometric": false
+      }
+    },
+    "venus-brightness": {
+      "question": "How bright and how large did Venus appear?",
+      "read": "Read visualMagnitude and apparentDiameterDegrees. A smaller magnitude means a brighter object.",
+      "show": [
+        "object",
+        "visualMagnitude",
+        "apparentDiameterDegrees"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Venus",
+        "geometric": false
+      }
+    }
+  }
+}
