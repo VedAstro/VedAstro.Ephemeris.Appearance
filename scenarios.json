@@ -2,7 +2,7 @@
   "method": "EphemerisAppearance",
   "scenarios": {
     "moon-illumination": {
-      "question": "How bright was the visible face of the Moon at this date?",
+      "question": "How much of the Moon\u2019s visible face was lit?",
       "read": "Multiply the illuminatedFraction by 100 for percent illumination.",
       "show": [
         "object",
@@ -40,6 +40,34 @@
       "parameters": {
         "time": "2000-01-01T12:00:00Z",
         "objectName": "Venus",
+        "geometric": false
+      }
+    },
+    "jupiter-diameter": {
+      "question": "How large did Jupiter appear compared with Venus?",
+      "read": "Convert apparentDiameterDegrees to arcseconds by multiplying by 3,600.",
+      "show": [
+        "object",
+        "visualMagnitude",
+        "apparentDiameterDegrees"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Jupiter",
+        "geometric": false
+      }
+    },
+    "moon-elongation": {
+      "question": "How far from the Sun did the Moon appear in the sky?",
+      "read": "Read elongationDegrees. This angle is distinct from the illuminated fraction.",
+      "show": [
+        "object",
+        "elongationDegrees",
+        "illuminatedFraction"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "objectName": "Moon",
         "geometric": false
       }
     }
