@@ -6,6 +6,16 @@ Compare Moon illumination, planetary brightness, elongation, and apparent diamet
 
 **[Try the API builder ↗](https://vedastro.org/Swiss-Ephemeris-Moon-Phases-Planetary-Magnitudes-Free-API-Builder.html)** · [Pick a scenario](#-pick-a-scenario) · [Run an example](#-run-an-example) · [Read a result](#-read-a-result)
 
+## How large, bright and illuminated will Venus look?
+
+Illuminated fraction measures the share of the apparent disk in sunlight. Angular diameter measures how wide that disk appears. A sky atlas needs both to draw a planet to scale, while an observing list can use apparent magnitude to sort targets by brightness. [Swiss Ephemeris phase, diameter and apparent magnitude](https://www.astro.com/swisseph/swephprg.htm#swe_pheno_ut-and-swe_pheno-planetary-phenomena).
+
+### Drawing Venus at two dates
+
+Request Venus at two instants and compare the diameter with the illuminated fraction. Venus can appear larger as a thin crescent when it is closer to Earth. Use the fraction to shade the disk and magnitude for the brightness label. Smaller magnitude numbers indicate brighter objects.
+
+For a production integration, see [API pricing and key purchase options](https://vedastro.org/Developer-API-Pricing.html).
+
 ## 🚀 Run an example
 
 Clone this repo, then run either set of commands from its root. The examples use the official SDKs and work on the public free tier. Pick any scenario name from the list below.
